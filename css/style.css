@@ -375,11 +375,43 @@ img.btn-icon {
     border-radius: 10px;
     box-shadow: 0 20px 40px var(--shadow-dark);
     object-fit: cover;
+    object-position: top;
 }
 
 .hero-slide.active {
     opacity: 1;
     position: relative;
+}
+
+/* Featured Image Section */
+.featured-image-section {
+    padding: 40px 0;
+    background: var(--white);
+}
+
+.featured-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.featured-image {
+    width: 100%;
+    max-width: 800px;
+    height: 400px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px var(--shadow);
+    transition: all 0.5s ease;
+}
+
+.featured-image:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px var(--shadow-dark);
 }
 
 /* Scrolling Banner */
@@ -923,6 +955,7 @@ img.btn-icon {
     border-radius: 10px;
     border-left: 5px solid var(--primary-yellow);
     transition: all 0.3s ease;
+    cursor: pointer;
 }
 
 .faq-item:hover {
@@ -934,11 +967,54 @@ img.btn-icon {
 .faq-question {
     color: var(--dark-bg);
     margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
 }
 
 .faq-question strong {
     font-size: 1.05rem;
     line-height: 1.5;
+    flex: 1;
+}
+
+.faq-toggle {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-yellow);
+    transition: transform 0.3s ease;
+    margin-left: 15px;
+    user-select: none;
+}
+
+.faq-item.active .faq-toggle {
+    transform: rotate(45deg);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+    padding: 0 0;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 500px;
+    padding: 15px 0;
+}
+
+/* Desktop: Show FAQ answers by default */
+@media (min-width: 769px) {
+    .faq-answer {
+        max-height: 500px;
+        padding: 15px 0;
+    }
+    
+    .faq-item.active .faq-answer {
+        max-height: 500px;
+        padding: 15px 0;
+    }
 }
 
 .faq-answer p {
@@ -1702,6 +1778,16 @@ img.btn-icon {
         grid-template-columns: 1fr;
     }
 
+    .hero-image {
+        order: 1;
+    }
+
+    .hero-text {
+        order: 2;
+        text-align: center;
+        margin-top: 30px;
+    }
+
     .hero-slideshow,
     .hero-slide {
         width: 500px;
@@ -1859,6 +1945,16 @@ img.btn-icon {
         transform: translateY(-2px);
     }
 
+    .faq-item.active .faq-answer {
+        max-height: 800px;
+    }
+    
+    /* Mobile: Keep collapsed by default */
+    .faq-answer {
+        max-height: 0;
+        padding: 0 0;
+    }
+
     .help-grid {
         grid-template-columns: 1fr;
         gap: 20px;
@@ -1885,6 +1981,24 @@ img.btn-icon {
 
     .stat-label {
         font-size: 0.85rem;
+    }
+
+    /* Featured Image Mobile Styles */
+    .featured-image-section {
+        padding: 30px 0;
+    }
+
+    .featured-image-container {
+        padding: 0 15px;
+    }
+
+    .featured-image {
+        height: 250px;
+        border-radius: 10px;
+    }
+
+    .featured-image:hover {
+        transform: none;
     }
 }
 
@@ -2541,6 +2655,22 @@ img.btn-icon {
     
     .feature-number {
         margin-bottom: 10px;
+    }
+}
+
+/* Enquiry Page Mobile Reordering */
+@media (max-width: 768px) {
+    .enquiry-mobile-order {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .clinic-info-section {
+        order: 2;
+    }
+    
+    .contact-form-section {
+        order: 1;
     }
 }
 

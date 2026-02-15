@@ -202,3 +202,20 @@ function initHeroSlideshow() {
 
 // Initialize slideshow when DOM is loaded
 document.addEventListener('DOMContentLoaded', initHeroSlideshow);
+
+// FAQ Accordion Functionality
+function toggleFAQ(element) {
+    const faqItem = element.parentElement;
+    const faqGrid = faqItem.parentElement;
+    const allFaqItems = faqGrid.querySelectorAll('.faq-item');
+    
+    // Close all FAQ items
+    allFaqItems.forEach(item => {
+        if (item !== faqItem) {
+            item.classList.remove('active');
+        }
+    });
+    
+    // Toggle the clicked FAQ item
+    faqItem.classList.toggle('active');
+}

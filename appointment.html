@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Book your dental appointment at Ithihas Dental Clinic. Easy online booking with flexible appointment times.">
+    <meta name="keywords" content="book appointment, dental appointment, dentist booking, schedule dental visit">
+    <title>Book Appointment - Ithihas Dental Clinic</title>
+    <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="images/logo.png" alt="Ithihas Dental Clinic Logo">
+                </div>
+                <h1>Ithihas <span>Dental Clinic</span></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Our Doctors</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="appointment.html">Book Appointment</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="enquire.html">Enquire</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 80px 0 60px;">
+        <div class="container">
+            <div class="hero-content" style="grid-template-columns: 1fr; text-align: center;">
+                <div class="hero-text">
+                    <h1>Book Your <span class="highlight">Appointment</span></h1>
+                    <p>Schedule your visit with our expert dentists. We offer flexible appointment times to fit your
+                        busy schedule.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Form Section -->
+    <section class="section appointment-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Schedule Your <span style="color: var(--primary-color);">Appointment</span></h2>
+                <p>Fill out the form below and we'll get back to you shortly</p>
+            </div>
+
+            <div class="appointment-layout">
+                <!-- Left Side: Form -->
+                <div class="form-container">
+                    <form id="appointmentForm">
+                        <div class="form-grid">
+                            <!-- Name -->
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" required>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="form-group full-width">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="your.email@example.com"
+                                    required>
+                            </div>
+
+                            <!-- Service -->
+                            <div class="form-group">
+                                <label for="service">Select Service *</label>
+                                <select id="service" name="service" required>
+                                    <option value="">Choose a service</option>
+                                    <option value="routine-checkup">Routine Checkup</option>
+                                    <option value="teeth-cleaning">Teeth Cleaning</option>
+                                    <option value="root-canal">Root Canal Treatment (RCT)</option>
+                                    <option value="orthodontics">Orthodontic Alignment</option>
+                                    <option value="braces">Braces Treatment</option>
+                                    <option value="wisdom-tooth">Wisdom Tooth Extraction</option>
+                                    <option value="dental-implants">Dental Implants</option>
+                                    <option value="crowns-bridges">Crowns & Bridges</option>
+                                    <option value="teeth-whitening">Teeth Whitening</option>
+                                    <option value="gum-treatment">Gum Care & Treatment</option>
+                                    <option value="laser-dentistry">Laser Dentistry</option>
+                                    <option value="composite-filling">Composite Filling</option>
+                                    <option value="dental-xray">Dental X-Ray</option>
+                                    <option value="emergency">Emergency Dental Care</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <!-- Doctor -->
+                            <div class="form-group">
+                                <label for="doctor">Preferred Doctor *</label>
+                                <select id="doctor" name="doctor" required>
+                                    <option value="">Choose a doctor</option>
+                                    <option value="dr-sharma">Dr. Rajesh Sharma (Prosthodontist)</option>
+                                    <option value="dr-patel">Dr. Priya Patel (Orthodontist)</option>
+                                    <option value="dr-reddy">Dr. Arjun Reddy (Endodontist)</option>
+                                    <option value="any">Any Available Doctor</option>
+                                </select>
+                            </div>
+
+                            <!-- Date -->
+                            <div class="form-group">
+                                <label for="date">Preferred Date *</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+
+                            <!-- Time -->
+                            <div class="form-group">
+                                <label for="time">Preferred Time *</label>
+                                <select id="time" name="time" required>
+                                    <option value="">Choose time slot</option>
+                                    <option value="09:00">09:00 AM</option>
+                                    <option value="10:00">10:00 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="14:00">02:00 PM</option>
+                                    <option value="15:00">03:00 PM</option>
+                                    <option value="16:00">04:00 PM</option>
+                                    <option value="17:00">05:00 PM</option>
+                                    <option value="18:00">06:00 PM</option>
+                                </select>
+                            </div>
+
+                            <!-- Message -->
+                            <div class="form-group full-width">
+                                <label for="message">Additional Message (Optional)</label>
+                                <textarea id="message" name="message"
+                                    placeholder="Any specific concerns or requirements..."></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <img src="images/appointment-book.png" alt="Book" class="btn-icon"
+                                style="filter: brightness(0);">
+                            Book Appointment
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Right Side: Before Your Appointment -->
+                <div class="appointment-sidebar">
+                    <div class="info-box">
+                        <h3>Before Your Appointment</h3>
+                        <ul class="info-list">
+                            <li>
+                                <span class="info-bullet">✓</span>
+                                <div>
+                                    <strong>Bring Your Records</strong>
+                                    <p>If you have previous dental records, X-rays, or medical history, please bring
+                                        them along.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="info-bullet">✓</span>
+                                <div>
+                                    <strong>Arrive Early</strong>
+                                    <p>Please arrive 10-15 minutes before your scheduled appointment time for
+                                        registration.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="info-bullet">✓</span>
+                                <div>
+                                    <strong>Payment Options</strong>
+                                    <p>We accept cash, cards, and digital payments. Insurance claims are also processed.
+                                    </p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="info-bullet">✓</span>
+                                <div>
+                                    <strong>Need to Reschedule?</strong>
+                                    <p>Please inform us at least 24 hours in advance if you need to change your
+                                        appointment.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to common questions about our services</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <strong>1. Is there a difference between dentists and orthodontists?</strong>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Dentists deal with a wide variety of oral health problems. Orthodontists are dentists who
+                            specialise in the alignment of the teeth and jaws.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <strong>2. Can dentists treat orthodontic conditions?</strong>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, a few dentists are qualified as both orthodontists and dentists. You can check with
+                            Ithihas Dental Clinic about this information.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <strong>3. How often should I visit a dentist?</strong>
+                    </div>
+                    <div class="faq-answer">
+                        <p>It is often recommended that you visit a dentist twice a year or once every three to six
+                            months.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <strong>4. What areas of expertise does Ithihas Dental Clinic in Hyderabad have?</strong>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Ithihas Dental Clinic specialises in many, including Dental Surgeon, , etc.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <strong>5. What are the business hours of operation of Ithihas Dental Clinic in
+                            Hyderabad?</strong>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The business hours at Ithihas Dental Clinic in Hyderabad are Monday:- 10:00 am - 9:00 pm,
+                            Tuesday:- 10:00 am - 9:00 pm, Wednesday:- 10:00 am - 9:00 pm, Thursday:- 10:00 am - 9:00 pm,
+                            Friday:- 10:00 am - 9:00 pm, Saturday:- 10:00 am - 9:00 pm, Sunday:- 10:00 am - 2:00 pm.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <strong>6. Where is the Ithihas Dental Clinic clinic in Miyapur located?</strong>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The location of the clinic of Ithihas Dental Clinic in Miyapur is Opp to Steps School, Near
+                            to Miyapur Metro Stations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Have Questions Section -->
+    <section class="section help-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Need Help?</h2>
+                <p>Get in touch with us for urgent appointments or any queries</p>
+            </div>
+            <div class="help-grid">
+                <div class="help-card">
+                    <div class="help-icon">
+                        <img src="images/phone-call.png" alt="Phone" class="help-icon-img">
+                    </div>
+                    <h3>Call Us</h3>
+                    <p class="help-value"><a href="tel:+919391932675">+91 93919 32675</a></p>
+                    <p class="help-desc">Available for immediate assistance</p>
+                </div>
+                <div class="help-card">
+                    <div class="help-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                        </svg>
+                    </div>
+                    <h3>Email Us</h3>
+                    <p class="help-value"><a href="mailto:info@ithihasdental.com">info@ithihasdental.com</a></p>
+                    <p class="help-desc">We'll respond within 24 hours</p>
+                </div>
+                <div class="help-card">
+                    <div class="help-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                        </svg>
+                    </div>
+                    <h3>Visit Us</h3>
+                    <p class="help-value"><a href="https://maps.app.goo.gl/iJAr4rCZzH8tfXtT7" target="_blank" style="color: inherit; text-decoration: none;">Miyapur</a></p>
+                    <p class="help-desc">Hyderabad - 500049</p>
+                </div>
+                <div class="help-card">
+                    <div class="help-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" />
+                        </svg>
+                    </div>
+                    <h3>Clinic Hours</h3>
+                    <p class="help-value">Mon-Sat: 10AM - 9PM</p>
+                    <p class="help-desc">Sunday: 10AM - 2PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Popup -->
+    <div id="successPopup" class="popup">
+        <div class="popup-content">
+            <span class="popup-close">&times;</span>
+            <div class="popup-icon">
+                <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#4CAF50" stroke-width="2">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M9 12l2 2 4-4" />
+                </svg>
+            </div>
+            <h2>Appointment Booked Successfully!</h2>
+            <p>Thank you for choosing Ithihas Dental Clinic. We have received your appointment request and will confirm
+                it shortly via phone or email.</p>
+            <a href="index.html" class="btn btn-primary" style="margin-top: 10px;">
+                <img src="images/appointment-book.png" alt="Home" class="btn-icon" style="filter: brightness(0);">
+                Back to Home
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section footer-about">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <img src="images/logo.png" alt="Ithihas Dental Clinic Logo">
+                        </div>
+                        <h3><span class="white">Ithihas</span> <span>Dental Clinic</span></h3>
+                    </div>
+                    <p>Committed to excellence in dental care, providing comprehensive treatments with modern technology
+                        and compassionate service.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About Our Doctors</a>
+                        <a href="services.html">Services</a>
+                        <a href="gallery.html">Gallery</a>
+                        <a href="appointment.html">Book Appointment</a>
+                        <a href="enquire.html">Enquire</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <span class="contact-icon location-icon"></span>
+                            <p>1st Floor, Bhargavi Complex<br>Calvary Temple Rd, Hafeezpet<br>Miyapur, Hyderabad -
+                                500049</p>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon phone-icon-footer"></span>
+                            <p><a href="tel:+919391932675">08008344244</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon email-icon"></span>
+                            <p><a href="mailto:info@ithihasdental.com">info@ithihasdental.com</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon clock-icon"></span>
+                            <p>Mon-Sat: 10AM - 2PM, 5PM - 9PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/profile.php?id=61580518872417&rdid=vn5l3PqbfaZJUuoa&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1ANAYwW52d%2F#"
+                            target="_blank" class="social-icon" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/ithihas_dental" target="_blank" class="social-icon"
+                            aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.youtube.com/@pingalisahithi" target="_blank" class="social-icon"
+                            aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2026</span> Ithihas Dental Clinic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Popup Modal -->
+    <div id="successModal" class="modal success-modal">
+        <div class="modal-content success-content">
+            <div class="success-icon">
+                <svg viewBox="0 0 52 52" class="success-checkmark">
+                    <circle class="success-checkmark-circle" cx="26" cy="26" r="25" fill="none" />
+                    <path class="success-checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8" />
+                </svg>
+            </div>
+            <h2
+                style="font-size: 2rem; margin-top: 20px; margin-bottom: 15px; color: var(--dark-bg); text-align: center;">
+                Success!</h2>
+            <p style="color: var(--text-light); text-align: center; font-size: 1.1rem; margin-bottom: 25px;">Your
+                appointment has been booked! We will contact you soon.</p>
+            <button class="success-close-btn" onclick="closeSuccessModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/appointment.js"></script>
+</body>
+
+</html>
